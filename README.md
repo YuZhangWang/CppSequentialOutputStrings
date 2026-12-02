@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/20SequentialOutputStrings` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppSequentialOutputStrings`](https://github.com/YuZhangWang/CppSequentialOutputStrings) |
-| 配套博客 | [Sequential Output Strings](https://yuzhang.wang/project-cpp-sequential-output-strings/) |
+| 配套博客 | [Sequential Output Strings](https://yuzhang.wang/235-cpp-sequential-output-strings/) |
 
 ## 目录结构
 
@@ -136,7 +136,7 @@ void Swap(char* P1, char* P2, char* P3)
 
 ## 相关文章
 
-- 博客文章：[Sequential Output Strings](https://yuzhang.wang/project-cpp-sequential-output-strings/)
+- 博客文章：[Sequential Output Strings](https://yuzhang.wang/235-cpp-sequential-output-strings/)
 - GitHub 仓库：[CppSequentialOutputStrings](https://github.com/YuZhangWang/CppSequentialOutputStrings)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
